@@ -32,6 +32,16 @@ FIRST RUN
   The app will ask you to set your name and your own access code the first
   time it opens — there's no default PIN built in.
 
+PHONE AND TABLET LAYOUT
+  On screens under 768 px wide, Ledger switches to an Android-style layout:
+  a top bar with the season label, a bottom navigation bar with icons, large
+  touch targets and stacked forms. On laptops it keeps the sidebar layout.
+  All styling is bundled, so the app also opens offline after the first visit.
+
+UPDATING AN INSTALLED COPY
+  After uploading this build, close and reopen the installed app twice. The
+  first open fetches the new files, the second runs them.
+
 SYNCING ACROSS DEVICES (PHONE, TABLET, LAPTOP) WITH A GOOGLE ACCOUNT
   This stores your data in a private, hidden folder in your own Google
   account's Drive, not your visible files and not email. To turn it on you

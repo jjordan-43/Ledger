@@ -1,5 +1,5 @@
-const CACHE = "ledger-shell-v2";
-const SHELL = ["./", "./index.html", "./bundle.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];
+const CACHE = "ledger-shell-v3";
+const SHELL = ["./", "./index.html", "./bundle.js", "./tailwind.css", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {
   // cache: "reload" skips the browser's HTTP cache so an update really fetches the new files
